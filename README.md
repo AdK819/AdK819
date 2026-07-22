@@ -37,7 +37,7 @@
 
 <h3 align="center">🤝 Looking Forward to Connect</h3>
 <p align="center">
-  <a href="https://linkedin.com/in/your-link" target="_blank"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"/></a>
+  <a href="www.linkedin.com/in/aditi-kudle-5a7619330" target="_blank"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"/></a>
   <a href="mailto:aditik.dmce19@gmail.com"><img src="https://img.icons8.com/color/48/gmail.png" alt="Mail"/></a>
 </p>
 
